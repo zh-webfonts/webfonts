@@ -5,7 +5,7 @@ fonts:
     value: '@fontsource/noto-sans-sc'
   version:
     changed: false
-    last_checked: 1796770580
+    last_checked: 1796807012
     published_on: '2026-12-06T13:12:54.452Z'
     version_number: 5.3.2
 - name: Noto Serif SC
@@ -14,7 +14,7 @@ fonts:
     value: '@fontsource/noto-serif-sc'
   version:
     changed: false
-    last_checked: 1796770580
+    last_checked: 1796807012
     published_on: '2026-12-06T13:12:57.738Z'
     version_number: 5.3.2
 - name: LXGW WenKai
@@ -23,6 +23,6 @@ fonts:
     value: https://github.com/lxgw/LxgwWenKai
   version:
     changed: false
-    last_checked: 1796770580
+    last_checked: 1796807012
     published_on: '2026-10-17T18:44:16Z'
     version_number: v1.530
